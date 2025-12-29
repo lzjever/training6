@@ -1,0 +1,954 @@
+{
+  "triplets": [
+    {
+      "anchor": "How old are you?",
+      "positive": "What is your age?",
+      "negative": "The sky is blue today."
+    },
+    {
+      "anchor": "How old are you?",
+      "positive": "What is your age?",
+      "negative": "I like to eat pizza."
+    },
+    {
+      "anchor": "How old are you?",
+      "positive": "What is your age?",
+      "negative": "今天天气很好"
+    },
+    {
+      "anchor": "How old are you?",
+      "positive": "What is your age?",
+      "negative": "我喜欢看电影"
+    },
+    {
+      "anchor": "How old are you?",
+      "positive": "What is your age?",
+      "negative": "The cat is sleeping."
+    },
+    {
+      "anchor": "How old are you?",
+      "positive": "What is your age?",
+      "negative": "汽车在路上行驶"
+    },
+    {
+      "anchor": "How old are you?",
+      "positive": "What is your age?",
+      "negative": "I need to buy groceries."
+    },
+    {
+      "anchor": "How old are you?",
+      "positive": "What is your age?",
+      "negative": "这本书很有趣"
+    },
+    {
+      "anchor": "How old are you?",
+      "positive": "What is your age?",
+      "negative": "The music is too loud."
+    },
+    {
+      "anchor": "How old are you?",
+      "positive": "What is your age?",
+      "negative": "我正在学习新技能"
+    },
+    {
+      "anchor": "你好吗？",
+      "positive": "你怎么样？",
+      "negative": "The sky is blue today."
+    },
+    {
+      "anchor": "你好吗？",
+      "positive": "你怎么样？",
+      "negative": "I like to eat pizza."
+    },
+    {
+      "anchor": "你好吗？",
+      "positive": "你怎么样？",
+      "negative": "今天天气很好"
+    },
+    {
+      "anchor": "你好吗？",
+      "positive": "你怎么样？",
+      "negative": "我喜欢看电影"
+    },
+    {
+      "anchor": "你好吗？",
+      "positive": "你怎么样？",
+      "negative": "The cat is sleeping."
+    },
+    {
+      "anchor": "你好吗？",
+      "positive": "你怎么样？",
+      "negative": "汽车在路上行驶"
+    },
+    {
+      "anchor": "你好吗？",
+      "positive": "你怎么样？",
+      "negative": "I need to buy groceries."
+    },
+    {
+      "anchor": "你好吗？",
+      "positive": "你怎么样？",
+      "negative": "这本书很有趣"
+    },
+    {
+      "anchor": "你好吗？",
+      "positive": "你怎么样？",
+      "negative": "The music is too loud."
+    },
+    {
+      "anchor": "你好吗？",
+      "positive": "你怎么样？",
+      "negative": "我正在学习新技能"
+    },
+    {
+      "anchor": "What's the weather like?",
+      "positive": "How is the weather?",
+      "negative": "The sky is blue today."
+    },
+    {
+      "anchor": "What's the weather like?",
+      "positive": "How is the weather?",
+      "negative": "I like to eat pizza."
+    },
+    {
+      "anchor": "What's the weather like?",
+      "positive": "How is the weather?",
+      "negative": "今天天气很好"
+    },
+    {
+      "anchor": "What's the weather like?",
+      "positive": "How is the weather?",
+      "negative": "我喜欢看电影"
+    },
+    {
+      "anchor": "What's the weather like?",
+      "positive": "How is the weather?",
+      "negative": "The cat is sleeping."
+    },
+    {
+      "anchor": "What's the weather like?",
+      "positive": "How is the weather?",
+      "negative": "汽车在路上行驶"
+    },
+    {
+      "anchor": "What's the weather like?",
+      "positive": "How is the weather?",
+      "negative": "I need to buy groceries."
+    },
+    {
+      "anchor": "What's the weather like?",
+      "positive": "How is the weather?",
+      "negative": "这本书很有趣"
+    },
+    {
+      "anchor": "What's the weather like?",
+      "positive": "How is the weather?",
+      "negative": "The music is too loud."
+    },
+    {
+      "anchor": "What's the weather like?",
+      "positive": "How is the weather?",
+      "negative": "我正在学习新技能"
+    },
+    {
+      "anchor": "我喜欢编程",
+      "positive": "我热爱写代码",
+      "negative": "The sky is blue today."
+    },
+    {
+      "anchor": "我喜欢编程",
+      "positive": "我热爱写代码",
+      "negative": "I like to eat pizza."
+    },
+    {
+      "anchor": "我喜欢编程",
+      "positive": "我热爱写代码",
+      "negative": "今天天气很好"
+    },
+    {
+      "anchor": "我喜欢编程",
+      "positive": "我热爱写代码",
+      "negative": "我喜欢看电影"
+    },
+    {
+      "anchor": "我喜欢编程",
+      "positive": "我热爱写代码",
+      "negative": "The cat is sleeping."
+    },
+    {
+      "anchor": "我喜欢编程",
+      "positive": "我热爱写代码",
+      "negative": "汽车在路上行驶"
+    },
+    {
+      "anchor": "我喜欢编程",
+      "positive": "我热爱写代码",
+      "negative": "I need to buy groceries."
+    },
+    {
+      "anchor": "我喜欢编程",
+      "positive": "我热爱写代码",
+      "negative": "这本书很有趣"
+    },
+    {
+      "anchor": "我喜欢编程",
+      "positive": "我热爱写代码",
+      "negative": "The music is too loud."
+    },
+    {
+      "anchor": "我喜欢编程",
+      "positive": "我热爱写代码",
+      "negative": "我正在学习新技能"
+    },
+    {
+      "anchor": "What time is it?",
+      "positive": "What's the time now?",
+      "negative": "The sky is blue today."
+    },
+    {
+      "anchor": "What time is it?",
+      "positive": "What's the time now?",
+      "negative": "I like to eat pizza."
+    },
+    {
+      "anchor": "What time is it?",
+      "positive": "What's the time now?",
+      "negative": "今天天气很好"
+    },
+    {
+      "anchor": "What time is it?",
+      "positive": "What's the time now?",
+      "negative": "我喜欢看电影"
+    },
+    {
+      "anchor": "What time is it?",
+      "positive": "What's the time now?",
+      "negative": "The cat is sleeping."
+    },
+    {
+      "anchor": "What time is it?",
+      "positive": "What's the time now?",
+      "negative": "汽车在路上行驶"
+    },
+    {
+      "anchor": "What time is it?",
+      "positive": "What's the time now?",
+      "negative": "I need to buy groceries."
+    },
+    {
+      "anchor": "What time is it?",
+      "positive": "What's the time now?",
+      "negative": "这本书很有趣"
+    },
+    {
+      "anchor": "What time is it?",
+      "positive": "What's the time now?",
+      "negative": "The music is too loud."
+    },
+    {
+      "anchor": "What time is it?",
+      "positive": "What's the time now?",
+      "negative": "我正在学习新技能"
+    },
+    {
+      "anchor": "人工智能很有趣",
+      "positive": "AI技术非常有意思",
+      "negative": "The sky is blue today."
+    },
+    {
+      "anchor": "人工智能很有趣",
+      "positive": "AI技术非常有意思",
+      "negative": "I like to eat pizza."
+    },
+    {
+      "anchor": "人工智能很有趣",
+      "positive": "AI技术非常有意思",
+      "negative": "今天天气很好"
+    },
+    {
+      "anchor": "人工智能很有趣",
+      "positive": "AI技术非常有意思",
+      "negative": "我喜欢看电影"
+    },
+    {
+      "anchor": "人工智能很有趣",
+      "positive": "AI技术非常有意思",
+      "negative": "The cat is sleeping."
+    },
+    {
+      "anchor": "人工智能很有趣",
+      "positive": "AI技术非常有意思",
+      "negative": "汽车在路上行驶"
+    },
+    {
+      "anchor": "人工智能很有趣",
+      "positive": "AI技术非常有意思",
+      "negative": "I need to buy groceries."
+    },
+    {
+      "anchor": "人工智能很有趣",
+      "positive": "AI技术非常有意思",
+      "negative": "这本书很有趣"
+    },
+    {
+      "anchor": "人工智能很有趣",
+      "positive": "AI技术非常有意思",
+      "negative": "The music is too loud."
+    },
+    {
+      "anchor": "人工智能很有趣",
+      "positive": "AI技术非常有意思",
+      "negative": "我正在学习新技能"
+    },
+    {
+      "anchor": "How are you doing?",
+      "positive": "How do you do?",
+      "negative": "The sky is blue today."
+    },
+    {
+      "anchor": "How are you doing?",
+      "positive": "How do you do?",
+      "negative": "I like to eat pizza."
+    },
+    {
+      "anchor": "How are you doing?",
+      "positive": "How do you do?",
+      "negative": "今天天气很好"
+    },
+    {
+      "anchor": "How are you doing?",
+      "positive": "How do you do?",
+      "negative": "我喜欢看电影"
+    },
+    {
+      "anchor": "How are you doing?",
+      "positive": "How do you do?",
+      "negative": "The cat is sleeping."
+    },
+    {
+      "anchor": "How are you doing?",
+      "positive": "How do you do?",
+      "negative": "汽车在路上行驶"
+    },
+    {
+      "anchor": "How are you doing?",
+      "positive": "How do you do?",
+      "negative": "I need to buy groceries."
+    },
+    {
+      "anchor": "How are you doing?",
+      "positive": "How do you do?",
+      "negative": "这本书很有趣"
+    },
+    {
+      "anchor": "How are you doing?",
+      "positive": "How do you do?",
+      "negative": "The music is too loud."
+    },
+    {
+      "anchor": "How are you doing?",
+      "positive": "How do you do?",
+      "negative": "我正在学习新技能"
+    },
+    {
+      "anchor": "Python是一门编程语言",
+      "positive": "Python是一种计算机语言",
+      "negative": "The sky is blue today."
+    },
+    {
+      "anchor": "Python是一门编程语言",
+      "positive": "Python是一种计算机语言",
+      "negative": "I like to eat pizza."
+    },
+    {
+      "anchor": "Python是一门编程语言",
+      "positive": "Python是一种计算机语言",
+      "negative": "今天天气很好"
+    },
+    {
+      "anchor": "Python是一门编程语言",
+      "positive": "Python是一种计算机语言",
+      "negative": "我喜欢看电影"
+    },
+    {
+      "anchor": "Python是一门编程语言",
+      "positive": "Python是一种计算机语言",
+      "negative": "The cat is sleeping."
+    },
+    {
+      "anchor": "Python是一门编程语言",
+      "positive": "Python是一种计算机语言",
+      "negative": "汽车在路上行驶"
+    },
+    {
+      "anchor": "Python是一门编程语言",
+      "positive": "Python是一种计算机语言",
+      "negative": "I need to buy groceries."
+    },
+    {
+      "anchor": "Python是一门编程语言",
+      "positive": "Python是一种计算机语言",
+      "negative": "这本书很有趣"
+    },
+    {
+      "anchor": "Python是一门编程语言",
+      "positive": "Python是一种计算机语言",
+      "negative": "The music is too loud."
+    },
+    {
+      "anchor": "Python是一门编程语言",
+      "positive": "Python是一种计算机语言",
+      "negative": "我正在学习新技能"
+    },
+    {
+      "anchor": "What's your name?",
+      "positive": "May I know your name?",
+      "negative": "The sky is blue today."
+    },
+    {
+      "anchor": "What's your name?",
+      "positive": "May I know your name?",
+      "negative": "I like to eat pizza."
+    },
+    {
+      "anchor": "What's your name?",
+      "positive": "May I know your name?",
+      "negative": "今天天气很好"
+    },
+    {
+      "anchor": "What's your name?",
+      "positive": "May I know your name?",
+      "negative": "我喜欢看电影"
+    },
+    {
+      "anchor": "What's your name?",
+      "positive": "May I know your name?",
+      "negative": "The cat is sleeping."
+    },
+    {
+      "anchor": "What's your name?",
+      "positive": "May I know your name?",
+      "negative": "汽车在路上行驶"
+    },
+    {
+      "anchor": "What's your name?",
+      "positive": "May I know your name?",
+      "negative": "I need to buy groceries."
+    },
+    {
+      "anchor": "What's your name?",
+      "positive": "May I know your name?",
+      "negative": "这本书很有趣"
+    },
+    {
+      "anchor": "What's your name?",
+      "positive": "May I know your name?",
+      "negative": "The music is too loud."
+    },
+    {
+      "anchor": "What's your name?",
+      "positive": "May I know your name?",
+      "negative": "我正在学习新技能"
+    },
+    {
+      "anchor": "机器学习很强大",
+      "positive": "ML技术非常强大",
+      "negative": "The sky is blue today."
+    },
+    {
+      "anchor": "机器学习很强大",
+      "positive": "ML技术非常强大",
+      "negative": "I like to eat pizza."
+    },
+    {
+      "anchor": "机器学习很强大",
+      "positive": "ML技术非常强大",
+      "negative": "今天天气很好"
+    },
+    {
+      "anchor": "机器学习很强大",
+      "positive": "ML技术非常强大",
+      "negative": "我喜欢看电影"
+    },
+    {
+      "anchor": "机器学习很强大",
+      "positive": "ML技术非常强大",
+      "negative": "The cat is sleeping."
+    },
+    {
+      "anchor": "机器学习很强大",
+      "positive": "ML技术非常强大",
+      "negative": "汽车在路上行驶"
+    },
+    {
+      "anchor": "机器学习很强大",
+      "positive": "ML技术非常强大",
+      "negative": "I need to buy groceries."
+    },
+    {
+      "anchor": "机器学习很强大",
+      "positive": "ML技术非常强大",
+      "negative": "这本书很有趣"
+    },
+    {
+      "anchor": "机器学习很强大",
+      "positive": "ML技术非常强大",
+      "negative": "The music is too loud."
+    },
+    {
+      "anchor": "机器学习很强大",
+      "positive": "ML技术非常强大",
+      "negative": "我正在学习新技能"
+    },
+    {
+      "anchor": "How old are you?",
+      "positive": "What is your age?",
+      "negative": "你怎么样？"
+    },
+    {
+      "anchor": "How old are you?",
+      "positive": "What is your age?",
+      "negative": "How is the weather?"
+    },
+    {
+      "anchor": "How old are you?",
+      "positive": "What is your age?",
+      "negative": "我热爱写代码"
+    },
+    {
+      "anchor": "How old are you?",
+      "positive": "What is your age?",
+      "negative": "What's the time now?"
+    },
+    {
+      "anchor": "How old are you?",
+      "positive": "What is your age?",
+      "negative": "AI技术非常有意思"
+    },
+    {
+      "anchor": "How old are you?",
+      "positive": "What is your age?",
+      "negative": "How do you do?"
+    },
+    {
+      "anchor": "How old are you?",
+      "positive": "What is your age?",
+      "negative": "Python是一种计算机语言"
+    },
+    {
+      "anchor": "How old are you?",
+      "positive": "What is your age?",
+      "negative": "May I know your name?"
+    },
+    {
+      "anchor": "How old are you?",
+      "positive": "What is your age?",
+      "negative": "ML技术非常强大"
+    },
+    {
+      "anchor": "你好吗？",
+      "positive": "你怎么样？",
+      "negative": "What is your age?"
+    },
+    {
+      "anchor": "你好吗？",
+      "positive": "你怎么样？",
+      "negative": "How is the weather?"
+    },
+    {
+      "anchor": "你好吗？",
+      "positive": "你怎么样？",
+      "negative": "我热爱写代码"
+    },
+    {
+      "anchor": "你好吗？",
+      "positive": "你怎么样？",
+      "negative": "What's the time now?"
+    },
+    {
+      "anchor": "你好吗？",
+      "positive": "你怎么样？",
+      "negative": "AI技术非常有意思"
+    },
+    {
+      "anchor": "你好吗？",
+      "positive": "你怎么样？",
+      "negative": "How do you do?"
+    },
+    {
+      "anchor": "你好吗？",
+      "positive": "你怎么样？",
+      "negative": "Python是一种计算机语言"
+    },
+    {
+      "anchor": "你好吗？",
+      "positive": "你怎么样？",
+      "negative": "May I know your name?"
+    },
+    {
+      "anchor": "你好吗？",
+      "positive": "你怎么样？",
+      "negative": "ML技术非常强大"
+    },
+    {
+      "anchor": "What's the weather like?",
+      "positive": "How is the weather?",
+      "negative": "What is your age?"
+    },
+    {
+      "anchor": "What's the weather like?",
+      "positive": "How is the weather?",
+      "negative": "你怎么样？"
+    },
+    {
+      "anchor": "What's the weather like?",
+      "positive": "How is the weather?",
+      "negative": "我热爱写代码"
+    },
+    {
+      "anchor": "What's the weather like?",
+      "positive": "How is the weather?",
+      "negative": "What's the time now?"
+    },
+    {
+      "anchor": "What's the weather like?",
+      "positive": "How is the weather?",
+      "negative": "AI技术非常有意思"
+    },
+    {
+      "anchor": "What's the weather like?",
+      "positive": "How is the weather?",
+      "negative": "How do you do?"
+    },
+    {
+      "anchor": "What's the weather like?",
+      "positive": "How is the weather?",
+      "negative": "Python是一种计算机语言"
+    },
+    {
+      "anchor": "What's the weather like?",
+      "positive": "How is the weather?",
+      "negative": "May I know your name?"
+    },
+    {
+      "anchor": "What's the weather like?",
+      "positive": "How is the weather?",
+      "negative": "ML技术非常强大"
+    },
+    {
+      "anchor": "我喜欢编程",
+      "positive": "我热爱写代码",
+      "negative": "What is your age?"
+    },
+    {
+      "anchor": "我喜欢编程",
+      "positive": "我热爱写代码",
+      "negative": "你怎么样？"
+    },
+    {
+      "anchor": "我喜欢编程",
+      "positive": "我热爱写代码",
+      "negative": "How is the weather?"
+    },
+    {
+      "anchor": "我喜欢编程",
+      "positive": "我热爱写代码",
+      "negative": "What's the time now?"
+    },
+    {
+      "anchor": "我喜欢编程",
+      "positive": "我热爱写代码",
+      "negative": "AI技术非常有意思"
+    },
+    {
+      "anchor": "我喜欢编程",
+      "positive": "我热爱写代码",
+      "negative": "How do you do?"
+    },
+    {
+      "anchor": "我喜欢编程",
+      "positive": "我热爱写代码",
+      "negative": "Python是一种计算机语言"
+    },
+    {
+      "anchor": "我喜欢编程",
+      "positive": "我热爱写代码",
+      "negative": "May I know your name?"
+    },
+    {
+      "anchor": "我喜欢编程",
+      "positive": "我热爱写代码",
+      "negative": "ML技术非常强大"
+    },
+    {
+      "anchor": "What time is it?",
+      "positive": "What's the time now?",
+      "negative": "What is your age?"
+    },
+    {
+      "anchor": "What time is it?",
+      "positive": "What's the time now?",
+      "negative": "你怎么样？"
+    },
+    {
+      "anchor": "What time is it?",
+      "positive": "What's the time now?",
+      "negative": "How is the weather?"
+    },
+    {
+      "anchor": "What time is it?",
+      "positive": "What's the time now?",
+      "negative": "我热爱写代码"
+    },
+    {
+      "anchor": "What time is it?",
+      "positive": "What's the time now?",
+      "negative": "AI技术非常有意思"
+    },
+    {
+      "anchor": "What time is it?",
+      "positive": "What's the time now?",
+      "negative": "How do you do?"
+    },
+    {
+      "anchor": "What time is it?",
+      "positive": "What's the time now?",
+      "negative": "Python是一种计算机语言"
+    },
+    {
+      "anchor": "What time is it?",
+      "positive": "What's the time now?",
+      "negative": "May I know your name?"
+    },
+    {
+      "anchor": "What time is it?",
+      "positive": "What's the time now?",
+      "negative": "ML技术非常强大"
+    },
+    {
+      "anchor": "人工智能很有趣",
+      "positive": "AI技术非常有意思",
+      "negative": "What is your age?"
+    },
+    {
+      "anchor": "人工智能很有趣",
+      "positive": "AI技术非常有意思",
+      "negative": "你怎么样？"
+    },
+    {
+      "anchor": "人工智能很有趣",
+      "positive": "AI技术非常有意思",
+      "negative": "How is the weather?"
+    },
+    {
+      "anchor": "人工智能很有趣",
+      "positive": "AI技术非常有意思",
+      "negative": "我热爱写代码"
+    },
+    {
+      "anchor": "人工智能很有趣",
+      "positive": "AI技术非常有意思",
+      "negative": "What's the time now?"
+    },
+    {
+      "anchor": "人工智能很有趣",
+      "positive": "AI技术非常有意思",
+      "negative": "How do you do?"
+    },
+    {
+      "anchor": "人工智能很有趣",
+      "positive": "AI技术非常有意思",
+      "negative": "Python是一种计算机语言"
+    },
+    {
+      "anchor": "人工智能很有趣",
+      "positive": "AI技术非常有意思",
+      "negative": "May I know your name?"
+    },
+    {
+      "anchor": "人工智能很有趣",
+      "positive": "AI技术非常有意思",
+      "negative": "ML技术非常强大"
+    },
+    {
+      "anchor": "How are you doing?",
+      "positive": "How do you do?",
+      "negative": "What is your age?"
+    },
+    {
+      "anchor": "How are you doing?",
+      "positive": "How do you do?",
+      "negative": "你怎么样？"
+    },
+    {
+      "anchor": "How are you doing?",
+      "positive": "How do you do?",
+      "negative": "How is the weather?"
+    },
+    {
+      "anchor": "How are you doing?",
+      "positive": "How do you do?",
+      "negative": "我热爱写代码"
+    },
+    {
+      "anchor": "How are you doing?",
+      "positive": "How do you do?",
+      "negative": "What's the time now?"
+    },
+    {
+      "anchor": "How are you doing?",
+      "positive": "How do you do?",
+      "negative": "AI技术非常有意思"
+    },
+    {
+      "anchor": "How are you doing?",
+      "positive": "How do you do?",
+      "negative": "Python是一种计算机语言"
+    },
+    {
+      "anchor": "How are you doing?",
+      "positive": "How do you do?",
+      "negative": "May I know your name?"
+    },
+    {
+      "anchor": "How are you doing?",
+      "positive": "How do you do?",
+      "negative": "ML技术非常强大"
+    },
+    {
+      "anchor": "Python是一门编程语言",
+      "positive": "Python是一种计算机语言",
+      "negative": "What is your age?"
+    },
+    {
+      "anchor": "Python是一门编程语言",
+      "positive": "Python是一种计算机语言",
+      "negative": "你怎么样？"
+    },
+    {
+      "anchor": "Python是一门编程语言",
+      "positive": "Python是一种计算机语言",
+      "negative": "How is the weather?"
+    },
+    {
+      "anchor": "Python是一门编程语言",
+      "positive": "Python是一种计算机语言",
+      "negative": "我热爱写代码"
+    },
+    {
+      "anchor": "Python是一门编程语言",
+      "positive": "Python是一种计算机语言",
+      "negative": "What's the time now?"
+    },
+    {
+      "anchor": "Python是一门编程语言",
+      "positive": "Python是一种计算机语言",
+      "negative": "AI技术非常有意思"
+    },
+    {
+      "anchor": "Python是一门编程语言",
+      "positive": "Python是一种计算机语言",
+      "negative": "How do you do?"
+    },
+    {
+      "anchor": "Python是一门编程语言",
+      "positive": "Python是一种计算机语言",
+      "negative": "May I know your name?"
+    },
+    {
+      "anchor": "Python是一门编程语言",
+      "positive": "Python是一种计算机语言",
+      "negative": "ML技术非常强大"
+    },
+    {
+      "anchor": "What's your name?",
+      "positive": "May I know your name?",
+      "negative": "What is your age?"
+    },
+    {
+      "anchor": "What's your name?",
+      "positive": "May I know your name?",
+      "negative": "你怎么样？"
+    },
+    {
+      "anchor": "What's your name?",
+      "positive": "May I know your name?",
+      "negative": "How is the weather?"
+    },
+    {
+      "anchor": "What's your name?",
+      "positive": "May I know your name?",
+      "negative": "我热爱写代码"
+    },
+    {
+      "anchor": "What's your name?",
+      "positive": "May I know your name?",
+      "negative": "What's the time now?"
+    },
+    {
+      "anchor": "What's your name?",
+      "positive": "May I know your name?",
+      "negative": "AI技术非常有意思"
+    },
+    {
+      "anchor": "What's your name?",
+      "positive": "May I know your name?",
+      "negative": "How do you do?"
+    },
+    {
+      "anchor": "What's your name?",
+      "positive": "May I know your name?",
+      "negative": "Python是一种计算机语言"
+    },
+    {
+      "anchor": "What's your name?",
+      "positive": "May I know your name?",
+      "negative": "ML技术非常强大"
+    },
+    {
+      "anchor": "机器学习很强大",
+      "positive": "ML技术非常强大",
+      "negative": "What is your age?"
+    },
+    {
+      "anchor": "机器学习很强大",
+      "positive": "ML技术非常强大",
+      "negative": "你怎么样？"
+    },
+    {
+      "anchor": "机器学习很强大",
+      "positive": "ML技术非常强大",
+      "negative": "How is the weather?"
+    },
+    {
+      "anchor": "机器学习很强大",
+      "positive": "ML技术非常强大",
+      "negative": "我热爱写代码"
+    },
+    {
+      "anchor": "机器学习很强大",
+      "positive": "ML技术非常强大",
+      "negative": "What's the time now?"
+    },
+    {
+      "anchor": "机器学习很强大",
+      "positive": "ML技术非常强大",
+      "negative": "AI技术非常有意思"
+    },
+    {
+      "anchor": "机器学习很强大",
+      "positive": "ML技术非常强大",
+      "negative": "How do you do?"
+    },
+    {
+      "anchor": "机器学习很强大",
+      "positive": "ML技术非常强大",
+      "negative": "Python是一种计算机语言"
+    },
+    {
+      "anchor": "机器学习很强大",
+      "positive": "ML技术非常强大",
+      "negative": "May I know your name?"
+    }
+  ]
+}

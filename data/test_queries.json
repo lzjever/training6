@@ -1,0 +1,40 @@
+{
+  "test_queries": [
+    {
+      "query": "How old are you?",
+      "relevant_docs": [
+        "What is your age?",
+        "How old are you?"
+      ],
+      "irrelevant_docs": [
+        "What's the weather like?",
+        "I like to eat pizza.",
+        "The sky is blue today."
+      ]
+    },
+    {
+      "query": "你好吗？",
+      "relevant_docs": [
+        "你怎么样？",
+        "你好吗？"
+      ],
+      "irrelevant_docs": [
+        "我喜欢编程",
+        "今天天气很好",
+        "我正在学习新技能"
+      ]
+    },
+    {
+      "query": "What's the weather like?",
+      "relevant_docs": [
+        "How is the weather?",
+        "What's the weather like?"
+      ],
+      "irrelevant_docs": [
+        "What time is it?",
+        "I need to buy groceries.",
+        "The music is too loud."
+      ]
+    }
+  ]
+}
